@@ -1,0 +1,15 @@
+export const FETCH_PATIENTS        = "FETCH_PATIENTS";
+export const SET_PATIENTS          = "SET_PATIENTS";
+export const SET_PAGE              = "SET_PAGE";
+export const SET_LOADING           = "SET_LOADING";
+export const SET_ERROR             = "SET_ERROR";
+
+export const SUBMIT_PATIENT_FORM   = "SUBMIT_PATIENT_FORM";
+export const QUEUE_PATIENT_FORM    = "QUEUE_PATIENT_FORM";
+export const FLUSH_OFFLINE_QUEUE   = "FLUSH_OFFLINE_QUEUE";
+export const REMOVE_FROM_QUEUE     = "REMOVE_FROM_QUEUE";
+export const FORM_SUBMIT_SUCCESS   = "FORM_SUBMIT_SUCCESS";
+
+export const FETCH_PATIENT_DETAILS = "FETCH_PATIENT_DETAILS";
+export const SET_PATIENT_DETAILS   = "SET_PATIENT_DETAILS";
+export const CLEAR_PATIENT_DETAILS = "CLEAR_PATIENT_DETAILS";
